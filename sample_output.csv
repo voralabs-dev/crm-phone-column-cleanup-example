@@ -1,0 +1,7 @@
+contact_id,name,company,phone,email,phone_e164,phone_international,phone_national,phone_valid,phone_possible,phone_type,phone_country,phone_region,phone_timezones,phone_duplicate,phone_error
+C-001,Alex Example,Northwind Supplies,+1 650-253-0000,alex@example.com,+16502530000,+1 650-253-0000,(650) 253-0000,true,true,fixed_line_or_mobile,US,"Mountain View, CA",America/Los_Angeles,false,
+C-002,Sam Sample,Northwind Supplies,6502530000,sam@example.com,+16502530000,+1 650-253-0000,(650) 253-0000,true,true,fixed_line_or_mobile,US,"Mountain View, CA",America/Los_Angeles,true,
+C-003,Jordan Demo,Contoso UK,+44 20 7183 8750,jordan@example.co.uk,+442071838750,+44 20 7183 8750,020 7183 8750,true,true,fixed_line,GB,London,Europe/London,false,
+C-004,Priya Placeholder,Fabrikam India,+91 81234 56789,priya@example.in,+918123456789,+91 81234 56789,081234 56789,true,true,mobile,IN,India,Asia/Calcutta,false,
+C-005,Casey Test,Tailspin Toys,not-a-number,casey@example.com,,,,false,false,,,,,,The string supplied did not seem to be a phone number.
+C-006,Robin Placeholder,Tailspin Toys,,robin@example.com,,,,,,,,,,,empty phone cell (not sent)

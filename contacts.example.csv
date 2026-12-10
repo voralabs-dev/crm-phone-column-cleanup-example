@@ -1,0 +1,7 @@
+contact_id,name,company,phone,email
+C-001,Alex Example,Northwind Supplies,+1 650-253-0000,alex@example.com
+C-002,Sam Sample,Northwind Supplies,6502530000,sam@example.com
+C-003,Jordan Demo,Contoso UK,+44 20 7183 8750,jordan@example.co.uk
+C-004,Priya Placeholder,Fabrikam India,+91 81234 56789,priya@example.in
+C-005,Casey Test,Tailspin Toys,not-a-number,casey@example.com
+C-006,Robin Placeholder,Tailspin Toys,,robin@example.com
